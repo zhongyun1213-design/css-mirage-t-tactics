@@ -1,0 +1,8 @@
+{
+  "areas": 625,
+  "goals": 10,
+  "directed_paths_checked": 6250,
+  "corner_heights_match_map": true,
+  "cycles": 0,
+  "limitation": "Static NAV consistency only; does not prove physical clearance or live BOT movement."
+}

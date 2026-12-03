@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "file": "maps/de_mirage_rc1.bsp",
+      "size_bytes": 21299397,
+      "sha256": "10261fd8c1e437dcf4d6ddf6758d022c0199c56190245d39a243c4d5e02d17c8"
+    },
+    {
+      "file": "maps/de_mirage_rc1.nav",
+      "size_bytes": 192413,
+      "sha256": "9509e2038a81fa12ca69423106654d4feff58030e0d91de7a1bb96e46951e8e9"
+    }
+  ],
+  "nav_version": 16,
+  "nav_subversion": 1,
+  "nav_recorded_bsp_size": 21299397,
+  "recorded_bsp_size_matches": true,
+  "limitation": "NAV recorded size matches BSP size; this is not a cryptographic NAV-to-BSP binding."
+}

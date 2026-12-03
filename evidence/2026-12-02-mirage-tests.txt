@@ -1,0 +1,737 @@
+L 12/02/2026 - 02:40:14: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 02:41:02: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 02:41:18: [mirage_tactics.smx] arrival Xavier
+L 12/02/2026 - 02:41:20: [mirage_tactics.smx] arrival Adam
+L 12/02/2026 - 02:41:26: [mirage_tactics.smx] fallback Greg stage=1
+L 12/02/2026 - 02:41:26: [mirage_tactics.smx] fallback Erik stage=1
+L 12/02/2026 - 02:41:58: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 02:42:04: [mirage_tactics.smx] fallback Xavier stage=0
+L 12/02/2026 - 02:42:04: [mirage_tactics.smx] fallback Erik stage=0
+L 12/02/2026 - 02:42:04: [mirage_tactics.smx] fallback Adam stage=0
+L 12/02/2026 - 02:42:04: [mirage_tactics.smx] fallback Greg stage=0
+L 12/02/2026 - 02:52:37: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:00:02: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:00:13: [mirage_tactics.smx] fallback Reed stage=0
+L 12/02/2026 - 03:00:14: [mirage_tactics.smx] fallback Dean stage=0
+L 12/02/2026 - 03:00:14: [mirage_tactics.smx] fallback Wyatt stage=0
+L 12/02/2026 - 03:00:14: [mirage_tactics.smx] fallback Andy stage=0
+L 12/02/2026 - 03:00:49: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:00:55: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:01:07: [mirage_tactics.smx] fallback Dean stage=0 area=369 next=370 xyz=864.1 567.7 -260.9
+L 12/02/2026 - 03:01:08: [mirage_tactics.smx] fallback Reed stage=0 area=57 next=369 xyz=896.1 567.3 -261.6
+L 12/02/2026 - 03:01:08: [mirage_tactics.smx] fallback Wyatt stage=0 area=80 next=369 xyz=844.3 535.7 -261.5
+L 12/02/2026 - 03:01:08: [mirage_tactics.smx] fallback Andy stage=0 area=57 next=369 xyz=875.6 535.7 -262.0
+L 12/02/2026 - 03:01:40: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:02:05: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:02:13: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:02:29: [mirage_tactics.smx] fallback Reed stage=0 area=80 next=369 xyz=848.6 549.8 -261.4
+L 12/02/2026 - 03:02:29: [mirage_tactics.smx] fallback Andy stage=0 area=370 next=370 xyz=866.8 565.8 -225.4
+L 12/02/2026 - 03:02:30: [mirage_tactics.smx] fallback Wyatt stage=0 area=257 next=358 xyz=811.2 631.7 -199.6
+L 12/02/2026 - 03:02:30: [mirage_tactics.smx] fallback Dean stage=0 area=57 next=369 xyz=886.5 563.8 -261.5
+L 12/02/2026 - 03:03:24: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:03:32: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:03:46: [mirage_tactics.smx] fallback Reed stage=0 area=57 next=369 xyz=882.5 564.4 -261.4
+L 12/02/2026 - 03:03:46: [mirage_tactics.smx] fallback Andy stage=0 area=80 next=369 xyz=850.5 549.8 -261.4
+L 12/02/2026 - 03:03:52: [mirage_tactics.smx] fallback Dean stage=0 area=80 next=369 xyz=861.5 549.8 -261.6
+L 12/02/2026 - 03:04:01: [mirage_tactics.smx] fallback Wyatt stage=1 area=73 next=52 xyz=-1734.8 672.0 -39.9
+L 12/02/2026 - 03:04:27: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:04:37: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:05:22: [mirage_tactics.smx] fallback Wyatt stage=0 area=359 next=257 xyz=848.2 668.4 -199.6
+L 12/02/2026 - 03:05:23: [mirage_tactics.smx] fallback Dean stage=0 area=359 next=257 xyz=848.2 647.9 -199.6
+L 12/02/2026 - 03:05:24: [mirage_tactics.smx] fallback Reed stage=0 area=257 next=358 xyz=799.4 599.7 -199.6
+L 12/02/2026 - 03:05:24: [mirage_tactics.smx] fallback Andy stage=0 area=257 next=358 xyz=799.4 631.7 -199.6
+L 12/02/2026 - 03:07:14: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=1010.43 -301.69 122.03
+L 12/02/2026 - 03:07:52: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=829.39 -198.07 -150.45
+L 12/02/2026 - 03:09:01: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=241.81 -277.63 -165.49
+L 12/02/2026 - 03:13:48: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:13:56: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:14:15: [mirage_tactics.smx] fallback Reed stage=0 area=2 next=471 xyz=1185.5 -45.0 -167.9
+L 12/02/2026 - 03:14:33: [mirage_tactics.smx] fallback Andy stage=1 area=73 next=52 xyz=-1735.2 672.0 -39.9
+L 12/02/2026 - 03:14:33: [mirage_tactics.smx] fallback Wyatt stage=1 area=73 next=52 xyz=-1703.1 672.0 -39.9
+L 12/02/2026 - 03:14:34: [mirage_tactics.smx] fallback Dean stage=1 area=347 next=52 xyz=-1671.1 672.0 -39.9
+L 12/02/2026 - 03:14:57: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:18:28: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:18:32: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 03:19:21: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=747.57 -1215.23 -260.82
+L 12/02/2026 - 03:58:39: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 03:58:54: [mirage_tactics.smx] plan=3 bots=4
+L 12/02/2026 - 03:59:31: [mirage_tactics.smx] fallback Connor stage=1 area=73 next=52 xyz=-1724.9 672.0 -39.9
+L 12/02/2026 - 03:59:41: [mirage_tactics.smx] arrival Gabe
+L 12/02/2026 - 03:59:57: [mirage_tactics.smx] arrival Ivan
+L 12/02/2026 - 04:00:49: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 04:01:36: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 04:02:00: [mirage_tactics.smx] arrival Gabe
+L 12/02/2026 - 04:02:01: [mirage_tactics.smx] arrival Ivan
+L 12/02/2026 - 04:03:50: [mirage_tactics.smx] plan=3 bots=4
+L 12/02/2026 - 04:04:14: [mirage_tactics.smx] fallback Troy stage=0 area=257 next=358 xyz=796.0 631.7 -199.6
+L 12/02/2026 - 04:04:40: [mirage_tactics.smx] arrival Ivan
+L 12/02/2026 - 04:08:01: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 04:08:27: [mirage_tactics.smx] arrival Gabe
+L 12/02/2026 - 04:09:10: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 04:09:47: [mirage_tactics.smx] fallback Gabe stage=0 area=143 next=42 xyz=299.9 -76.0 -174.1
+L 12/02/2026 - 04:11:49: [mirage_tactics.smx] plan=3 bots=4
+L 12/02/2026 - 04:12:24: [mirage_tactics.smx] fallback Connor stage=0 area=143 next=42 xyz=300.0 -76.0 -174.1
+L 12/02/2026 - 08:06:04: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:06:13: [mirage_tactics.smx] plan=2 bots=5
+L 12/02/2026 - 08:06:41: [mirage_tactics.smx] arrival Nate
+L 12/02/2026 - 08:06:48: [mirage_tactics.smx] fallback Finn stage=1 area=73 next=52 xyz=-1728.1 672.0 -39.9
+L 12/02/2026 - 08:08:30: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:08:33: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:09:03: [mirage_tactics.smx] fallback Perry stage=1 area=347 next=52 xyz=-1656.7 691.8 -39.9
+L 12/02/2026 - 08:09:05: [mirage_tactics.smx] fallback Finn stage=1 area=73 next=52 xyz=-1689.4 678.1 5.0
+L 12/02/2026 - 08:09:05: [mirage_tactics.smx] fallback Colin stage=1 area=73 next=52 xyz=-1689.4 684.8 -39.9
+L 12/02/2026 - 08:09:39: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=1150.00 -1000.00 -210.00
+L 12/02/2026 - 08:10:33: [mirage_probe.smx] PROBE LAUNCH xyz=1130.34 -1016.63 -162.57 velocity=-335.60 -193.76 848.11
+L 12/02/2026 - 08:10:39: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=916.01 -1043.35 -260.74
+L 12/02/2026 - 08:10:51: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:10:54: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:11:32: [mirage_tactics.smx] fallback Perry stage=1 area=347 next=52 xyz=-1656.7 691.8 -39.9
+L 12/02/2026 - 08:11:34: [mirage_tactics.smx] fallback Finn stage=1 area=73 next=52 xyz=-1689.4 678.1 5.0
+L 12/02/2026 - 08:11:35: [mirage_tactics.smx] fallback Colin stage=1 area=73 next=52 xyz=-1689.4 684.8 -39.9
+L 12/02/2026 - 08:12:26: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:12:29: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:13:48: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:13:53: [mirage_tactics.smx] ROUND_START game_time=526.83
+L 12/02/2026 - 08:14:02: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:14:48: [mirage_tactics.smx] fallback Nate stage=1 area=73 next=52 xyz=-1719.6 733.8 -39.9
+L 12/02/2026 - 08:14:48: [mirage_tactics.smx] fallback Finn stage=1 area=73 next=52 xyz=-1687.6 740.5 -39.9
+L 12/02/2026 - 08:14:49: [mirage_tactics.smx] fallback Perry stage=1 area=73 next=52 xyz=-1689.2 708.8 -39.9
+L 12/02/2026 - 08:14:53: [mirage_tactics.smx] arrival Colin
+L 12/02/2026 - 08:14:59: [mirage_tactics.smx] END event=bomb_planted game_time=580.03
+L 12/02/2026 - 08:15:44: [mirage_tactics.smx] END event=round_end game_time=625.14
+L 12/02/2026 - 08:15:49: [mirage_tactics.smx] ROUND_START game_time=630.14
+L 12/02/2026 - 08:16:00: [mirage_probe.smx] PROBE LAUNCH xyz=126.46 -1642.63 -109.77 velocity=278.59 280.98 -149.91
+L 12/02/2026 - 08:16:02: [mirage_probe.smx] PROBE SMOKE userid=11 xyz=204.25 -1587.70 -165.85
+L 12/02/2026 - 08:16:13: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:16:19: [mirage_tactics.smx] ROUND_START game_time=659.77
+L 12/02/2026 - 08:17:25: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:17:52: [mirage_tactics.smx] fallback Perry stage=0 area=143 next=42 xyz=300.0 -75.9 -174.1
+L 12/02/2026 - 08:18:28: [mirage_tactics.smx] arrival Nate
+L 12/02/2026 - 08:19:05: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 08:19:49: [mirage_probe.smx] PROBE LAUNCH userid=6 xyz=-1706.89 722.02 31.89 velocity=-293.13 -551.30 269.33
+L 12/02/2026 - 08:19:51: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=-1889.86 705.79 -37.96
+L 12/02/2026 - 08:20:38: [mirage_probe.smx] PROBE LAUNCH userid=6 xyz=-1707.27 721.31 29.55 velocity=-284.90 -535.82 156.31
+L 12/02/2026 - 08:20:40: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=-1865.91 750.83 -37.96
+L 12/02/2026 - 08:21:08: [mirage_probe.smx] PROBE LAUNCH userid=6 xyz=-1686.89 692.02 31.89 velocity=-293.13 -551.30 269.33
+L 12/02/2026 - 08:21:12: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=-2370.73 70.13 -165.88
+L 12/02/2026 - 08:22:06: [mirage_probe.smx] PROBE LAUNCH userid=6 xyz=-1686.02 693.66 35.11 velocity=-282.43 -531.17 447.86
+L 12/02/2026 - 08:22:09: [mirage_probe.smx] PROBE SMOKE userid=6 xyz=-1802.64 802.20 -37.96
+L 12/02/2026 - 08:22:34: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:22:36: [mirage_tactics.smx] ROUND_START game_time=1026.10
+L 12/02/2026 - 08:23:04: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 08:23:39: [mirage_tactics.smx] arrival Finn
+L 12/02/2026 - 08:23:46: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 08:23:52: [mirage_tactics.smx] arrival Colin
+L 12/02/2026 - 08:23:59: [mirage_tactics.smx] arrival Nate
+L 12/02/2026 - 08:24:39: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 08:24:43: [mirage_tactics.smx] ROUND_START game_time=1147.55
+L 12/02/2026 - 08:24:58: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 08:25:08: [mirage_tactics.smx] arrival Finn
+L 12/02/2026 - 08:25:10: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 08:26:09: [mirage_tactics.smx] fallback Colin stage=1 area=61 next=452 xyz=-23.9 -2047.0 -39.9
+L 12/02/2026 - 08:26:30: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 08:33:46: [mirage_tactics.smx] END event=round_end game_time=1688.56
+L 12/02/2026 - 08:33:53: [mirage_tactics.smx] ROUND_START game_time=1695.53
+L 12/02/2026 - 08:39:26: [mirage_tactics.smx] END event=bomb_planted game_time=2029.33
+L 12/02/2026 - 08:41:49: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 08:41:57: [mirage_tactics.smx] END event=round_end game_time=6.58
+L 12/02/2026 - 08:42:00: [mirage_tactics.smx] ROUND_START game_time=9.58
+L 12/02/2026 - 08:42:36: [mirage_tactics.smx] END event=round_end game_time=45.73
+L 12/02/2026 - 08:42:42: [mirage_tactics.smx] ROUND_START game_time=51.38
+L 12/02/2026 - 08:43:17: [mirage_tactics.smx] END event=bomb_planted game_time=85.94
+L 12/02/2026 - 08:43:29: [mirage_tactics.smx] END event=round_end game_time=97.96
+L 12/02/2026 - 08:43:34: [mirage_tactics.smx] ROUND_START game_time=103.30
+L 12/02/2026 - 08:44:15: [mirage_tactics.smx] END event=bomb_planted game_time=144.38
+L 12/02/2026 - 08:44:46: [mirage_tactics.smx] END event=round_end game_time=174.85
+L 12/02/2026 - 08:44:51: [mirage_tactics.smx] ROUND_START game_time=179.86
+L 12/02/2026 - 08:45:35: [mirage_tactics.smx] END event=bomb_planted game_time=223.97
+L 12/02/2026 - 08:45:48: [mirage_tactics.smx] END event=round_end game_time=237.04
+L 12/02/2026 - 08:45:53: [mirage_tactics.smx] ROUND_START game_time=242.05
+L 12/02/2026 - 08:46:50: [mirage_tactics.smx] END event=bomb_planted game_time=299.16
+L 12/02/2026 - 08:47:22: [mirage_tactics.smx] END event=round_end game_time=330.79
+L 12/02/2026 - 08:47:27: [mirage_tactics.smx] ROUND_START game_time=335.80
+L 12/02/2026 - 08:49:02: [mirage_tactics.smx] END event=round_end game_time=430.96
+L 12/02/2026 - 08:49:07: [mirage_tactics.smx] ROUND_START game_time=435.97
+L 12/02/2026 - 08:49:45: [mirage_tactics.smx] END event=round_end game_time=473.95
+L 12/02/2026 - 08:49:50: [mirage_tactics.smx] ROUND_START game_time=478.96
+L 12/02/2026 - 08:50:24: [mirage_tactics.smx] END event=bomb_planted game_time=513.43
+L 12/02/2026 - 08:50:53: [mirage_tactics.smx] END event=round_end game_time=542.47
+L 12/02/2026 - 08:50:58: [mirage_tactics.smx] ROUND_START game_time=547.48
+L 12/02/2026 - 08:51:49: [mirage_tactics.smx] END event=round_end game_time=598.66
+L 12/02/2026 - 08:51:55: [mirage_tactics.smx] ROUND_START game_time=604.51
+L 12/02/2026 - 08:52:48: [mirage_tactics.smx] END event=round_end game_time=657.19
+L 12/02/2026 - 08:52:52: [mirage_tactics.smx] END event=bomb_planted game_time=661.63
+L 12/02/2026 - 08:52:53: [mirage_tactics.smx] ROUND_START game_time=662.20
+L 12/02/2026 - 08:53:37: [mirage_tactics.smx] END event=bomb_planted game_time=706.46
+L 12/02/2026 - 08:53:52: [mirage_tactics.smx] END event=round_end game_time=721.21
+L 12/02/2026 - 08:53:58: [mirage_tactics.smx] ROUND_START game_time=727.28
+L 12/02/2026 - 08:54:56: [mirage_tactics.smx] END event=round_end game_time=784.82
+L 12/02/2026 - 08:54:58: [mirage_tactics.smx] ROUND_START game_time=786.91
+L 12/02/2026 - 08:55:51: [mirage_tactics.smx] END event=round_end game_time=839.77
+L 12/02/2026 - 08:55:56: [mirage_tactics.smx] ROUND_START game_time=844.78
+L 12/02/2026 - 08:56:37: [mirage_tactics.smx] END event=bomb_planted game_time=886.54
+L 12/02/2026 - 08:57:22: [mirage_tactics.smx] END event=round_end game_time=931.64
+L 12/02/2026 - 08:57:27: [mirage_tactics.smx] ROUND_START game_time=936.65
+L 12/02/2026 - 08:59:01: [mirage_tactics.smx] END event=bomb_planted game_time=1029.97
+L 12/02/2026 - 08:59:23: [mirage_tactics.smx] END event=round_end game_time=1052.64
+L 12/02/2026 - 08:59:29: [mirage_tactics.smx] ROUND_START game_time=1058.36
+L 12/02/2026 - 09:00:18: [mirage_tactics.smx] END event=bomb_planted game_time=1107.07
+L 12/02/2026 - 09:01:02: [mirage_tactics.smx] END event=round_end game_time=1151.21
+L 12/02/2026 - 11:06:02: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 11:06:42: [mirage_tactics.smx] END event=round_end game_time=38.05
+L 12/02/2026 - 11:06:45: [mirage_tactics.smx] ROUND_START game_time=41.05
+L 12/02/2026 - 11:07:32: [mirage_tactics.smx] END event=bomb_planted game_time=87.56
+L 12/02/2026 - 11:07:55: [mirage_tactics.smx] END event=round_end game_time=111.31
+L 12/02/2026 - 11:08:00: [mirage_tactics.smx] ROUND_START game_time=116.32
+L 12/02/2026 - 11:08:47: [mirage_tactics.smx] END event=round_end game_time=163.44
+L 12/02/2026 - 11:08:54: [mirage_tactics.smx] ROUND_START game_time=169.97
+L 12/02/2026 - 11:10:00: [mirage_tactics.smx] END event=bomb_planted game_time=236.47
+L 12/02/2026 - 11:10:31: [mirage_tactics.smx] END event=round_end game_time=267.26
+L 12/02/2026 - 11:10:36: [mirage_tactics.smx] ROUND_START game_time=272.27
+L 12/02/2026 - 11:11:13: [mirage_tactics.smx] END event=bomb_planted game_time=309.22
+L 12/02/2026 - 11:11:49: [mirage_tactics.smx] END event=round_end game_time=344.92
+L 12/02/2026 - 11:11:54: [mirage_tactics.smx] ROUND_START game_time=349.93
+L 12/02/2026 - 11:13:07: [mirage_tactics.smx] END event=round_end game_time=423.17
+L 12/02/2026 - 11:13:12: [mirage_tactics.smx] ROUND_START game_time=428.19
+L 12/02/2026 - 11:14:58: [mirage_tactics.smx] END event=round_end game_time=533.83
+L 12/02/2026 - 11:15:03: [mirage_tactics.smx] ROUND_START game_time=538.84
+L 12/02/2026 - 11:15:37: [mirage_tactics.smx] END event=bomb_planted game_time=573.11
+L 12/02/2026 - 11:16:02: [mirage_tactics.smx] END event=round_end game_time=598.15
+L 12/02/2026 - 11:16:07: [mirage_tactics.smx] ROUND_START game_time=603.16
+L 12/02/2026 - 11:18:11: [mirage_tactics.smx] END event=bomb_planted game_time=727.10
+L 12/02/2026 - 11:18:41: [mirage_tactics.smx] END event=round_end game_time=756.49
+L 12/02/2026 - 11:18:46: [mirage_tactics.smx] ROUND_START game_time=761.50
+L 12/02/2026 - 11:19:48: [mirage_tactics.smx] END event=bomb_planted game_time=823.58
+L 12/02/2026 - 11:20:00: [mirage_tactics.smx] END event=round_end game_time=835.97
+L 12/02/2026 - 11:20:05: [mirage_tactics.smx] ROUND_START game_time=840.98
+L 12/02/2026 - 11:20:56: [mirage_tactics.smx] END event=bomb_planted game_time=892.24
+L 12/02/2026 - 11:21:14: [mirage_tactics.smx] END event=round_end game_time=909.67
+L 12/02/2026 - 11:21:19: [mirage_tactics.smx] ROUND_START game_time=914.68
+L 12/02/2026 - 11:22:03: [mirage_tactics.smx] END event=bomb_planted game_time=958.91
+L 12/02/2026 - 11:22:39: [mirage_tactics.smx] END event=round_end game_time=994.69
+L 12/02/2026 - 11:22:44: [mirage_tactics.smx] ROUND_START game_time=999.70
+L 12/02/2026 - 11:23:37: [mirage_tactics.smx] END event=round_end game_time=1052.60
+L 12/02/2026 - 11:23:38: [mirage_tactics.smx] ROUND_START game_time=1054.31
+L 12/02/2026 - 11:24:32: [mirage_tactics.smx] END event=bomb_planted game_time=1107.61
+L 12/02/2026 - 11:24:51: [mirage_tactics.smx] END event=round_end game_time=1127.13
+L 12/02/2026 - 11:24:57: [mirage_tactics.smx] ROUND_START game_time=1133.02
+L 12/02/2026 - 11:25:39: [mirage_tactics.smx] END event=bomb_planted game_time=1175.41
+L 12/02/2026 - 11:25:54: [mirage_tactics.smx] END event=round_end game_time=1190.09
+L 12/02/2026 - 11:26:00: [mirage_tactics.smx] ROUND_START game_time=1196.38
+L 12/02/2026 - 11:27:00: [mirage_tactics.smx] END event=bomb_planted game_time=1255.60
+L 12/02/2026 - 11:27:26: [mirage_tactics.smx] END event=round_end game_time=1282.28
+L 12/02/2026 - 11:27:31: [mirage_tactics.smx] ROUND_START game_time=1287.29
+L 12/02/2026 - 11:28:19: [mirage_tactics.smx] END event=round_end game_time=1334.68
+L 12/02/2026 - 11:28:24: [mirage_tactics.smx] ROUND_START game_time=1339.69
+L 12/02/2026 - 11:29:15: [mirage_tactics.smx] END event=round_end game_time=1390.90
+L 12/02/2026 - 11:29:23: [mirage_tactics.smx] ROUND_START game_time=1398.78
+L 12/02/2026 - 11:31:30: [mirage_tactics.smx] END event=round_end game_time=1525.78
+L 12/02/2026 - 11:31:35: [mirage_tactics.smx] ROUND_START game_time=1530.79
+L 12/02/2026 - 11:32:27: [mirage_tactics.smx] END event=round_end game_time=1583.32
+L 12/02/2026 - 11:32:32: [mirage_tactics.smx] ROUND_START game_time=1588.33
+L 12/02/2026 - 11:33:08: [mirage_tactics.smx] END event=bomb_planted game_time=1623.55
+L 12/02/2026 - 11:33:32: [mirage_tactics.smx] END event=round_end game_time=1647.86
+L 12/02/2026 - 11:33:37: [mirage_tactics.smx] ROUND_START game_time=1652.88
+L 12/02/2026 - 11:34:14: [mirage_tactics.smx] END event=round_end game_time=1689.88
+L 12/02/2026 - 11:34:19: [mirage_tactics.smx] ROUND_START game_time=1694.89
+L 12/02/2026 - 11:35:46: [mirage_tactics.smx] END event=bomb_planted game_time=1782.10
+L 12/02/2026 - 11:35:54: [mirage_tactics.smx] END event=round_end game_time=1790.25
+L 12/02/2026 - 11:35:59: [mirage_tactics.smx] ROUND_START game_time=1795.26
+L 12/02/2026 - 11:36:58: [mirage_tactics.smx] END event=bomb_planted game_time=1853.77
+L 12/02/2026 - 11:36:59: [mirage_tactics.smx] END event=round_end game_time=1854.86
+L 12/02/2026 - 11:37:04: [mirage_tactics.smx] ROUND_START game_time=1859.88
+L 12/02/2026 - 11:37:56: [mirage_tactics.smx] END event=bomb_planted game_time=1911.58
+L 12/02/2026 - 11:38:05: [mirage_tactics.smx] END event=round_end game_time=1921.12
+L 12/02/2026 - 13:59:49: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 13:59:49: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 13:59:58: [mirage_tactics.smx] END event=round_end game_time=1.43
+L 12/02/2026 - 14:00:01: [mirage_tactics.smx] ROUND_START game_time=4.44
+L 12/02/2026 - 14:01:06: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:01:07: [mirage_tactics.smx] ROUND_START game_time=70.34
+L 12/02/2026 - 14:01:13: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 14:01:35: [mirage_tactics.smx] arrival Dean
+L 12/02/2026 - 14:01:37: [mirage_tactics.smx] arrival Martin
+L 12/02/2026 - 14:01:52: [mirage_tactics.smx] fallback Nate stage=1 area=61 next=452 xyz=-48.9 -2037.5 -11.9
+L 12/02/2026 - 14:02:24: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:02:27: [mirage_tactics.smx] ROUND_START game_time=144.02
+L 12/02/2026 - 14:02:40: [mirage_tactics.smx] plan=1 bots=4
+L 12/02/2026 - 14:02:49: [mirage_tactics.smx] arrival Dean
+L 12/02/2026 - 14:02:53: [mirage_tactics.smx] arrival Martin
+L 12/02/2026 - 14:03:42: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1686.89 692.02 13.94 velocity=-293.13 -551.30 269.33
+L 12/02/2026 - 14:03:46: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-2362.01 53.74 -165.96
+L 12/02/2026 - 14:04:32: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1683.80 690.80 31.89 velocity=-161.60 -603.11 269.33
+L 12/02/2026 - 14:04:37: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-2042.30 64.74 -165.96
+L 12/02/2026 - 14:04:38: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1683.66 691.32 33.01 velocity=-161.82 -603.92 329.33
+L 12/02/2026 - 14:04:41: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1803.64 239.22 -165.96
+L 12/02/2026 - 14:04:43: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1682.62 690.09 30.73 velocity=-107.34 -608.75 211.50
+L 12/02/2026 - 14:04:47: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1904.25 42.83 -165.98
+L 12/02/2026 - 14:04:49: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1682.45 691.05 33.01 velocity=-108.57 -615.73 329.33
+L 12/02/2026 - 14:04:52: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1756.07 225.58 -165.96
+L 12/02/2026 - 14:05:04: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1682.69 689.74 29.55 velocity=-105.37 -597.63 156.31
+L 12/02/2026 - 14:05:07: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1878.02 -105.89 -165.96
+L 12/02/2026 - 14:05:15: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1685.80 690.63 29.55 velocity=-227.33 -562.66 156.31
+L 12/02/2026 - 14:05:19: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1916.78 -285.64 -125.96
+L 12/02/2026 - 14:05:26: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1685.90 690.39 28.33 velocity=-221.34 -547.85 104.18
+L 12/02/2026 - 14:05:30: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1743.26 -118.39 -165.96
+L 12/02/2026 - 14:05:33: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1688.88 692.30 29.55 velocity=-348.07 -497.10 156.31
+L 12/02/2026 - 14:05:35: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1959.93 167.33 83.00
+L 12/02/2026 - 14:05:40: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1687.74 691.58 29.55 velocity=-303.42 -525.55 156.31
+L 12/02/2026 - 14:05:43: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1937.18 89.09 55.58
+L 12/02/2026 - 14:05:47: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1686.54 690.95 29.55 velocity=-256.46 -549.99 156.31
+L 12/02/2026 - 14:05:52: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1960.99 -234.32 -165.96
+L 12/02/2026 - 14:05:57: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1685.17 690.77 30.73 velocity=-211.41 -580.87 211.50
+L 12/02/2026 - 14:06:01: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-2127.55 32.72 -165.96
+L 12/02/2026 - 14:06:06: [mirage_probe.smx] PROBE LAUNCH userid=5 xyz=-1686.21 691.03 30.26 velocity=-249.82 -561.11 189.08
+L 12/02/2026 - 14:06:09: [mirage_probe.smx] PROBE SMOKE userid=5 xyz=-1968.88 -228.42 -165.96
+L 12/02/2026 - 14:12:43: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:12:43: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 14:12:46: [mirage_tactics.smx] END event=round_end game_time=1.43
+L 12/02/2026 - 14:12:50: [mirage_tactics.smx] ROUND_START game_time=4.44
+L 12/02/2026 - 14:13:05: [mirage_tactics.smx] plan=1 bots=5
+L 12/02/2026 - 14:13:34: [mirage_tactics.smx] arrival Will
+L 12/02/2026 - 14:13:36: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:13:38: [mirage_tactics.smx] arrival Reed
+L 12/02/2026 - 14:13:38: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:14:07: [mirage_tactics.smx] ROUND_START game_time=73.22
+L 12/02/2026 - 14:14:17: [mirage_tactics.smx] plan=1 bots=3
+L 12/02/2026 - 14:14:32: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:14:34: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:15:17: [mirage_tactics.smx] arrival Reed
+L 12/02/2026 - 14:15:54: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:15:59: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1978.35 -214.94 -165.96
+L 12/02/2026 - 14:16:01: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.46 691.14 30.26 velocity=-259.58 -556.67 189.08
+L 12/02/2026 - 14:16:05: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1984.41 -219.20 -165.96
+L 12/02/2026 - 14:16:06: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.43 691.20 30.50 velocity=-260.45 -558.54 200.24
+L 12/02/2026 - 14:16:10: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1993.14 -205.87 -165.96
+L 12/02/2026 - 14:16:12: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.73 691.19 30.02 velocity=-268.26 -550.02 178.04
+L 12/02/2026 - 14:16:17: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1993.26 -217.26 -165.96
+L 12/02/2026 - 14:16:19: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.70 691.25 30.26 velocity=-269.25 -552.05 189.08
+L 12/02/2026 - 14:16:23: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1997.96 -252.73 -165.96
+L 12/02/2026 - 14:16:25: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1686.67 691.32 30.50 velocity=-270.16 -553.91 200.24
+L 12/02/2026 - 14:16:29: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-2008.53 -194.60 -165.96
+L 12/02/2026 - 14:16:42: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1745.75 690.75 30.02 velocity=-229.24 -567.39 178.04
+L 12/02/2026 - 14:16:44: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1860.97 733.44 -37.96
+L 12/02/2026 - 14:16:46: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1746.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:16:48: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1877.51 737.95 -37.96
+L 12/02/2026 - 14:16:50: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1805.75 690.75 30.02 velocity=-229.24 -567.39 178.04
+L 12/02/2026 - 14:16:52: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1920.97 733.44 -37.96
+L 12/02/2026 - 14:16:54: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1806.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:16:56: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1937.51 737.95 -37.96
+L 12/02/2026 - 14:16:58: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1855.75 690.75 30.02 velocity=-229.24 -567.39 178.04
+L 12/02/2026 - 14:17:00: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-2144.94 170.05 86.56
+L 12/02/2026 - 14:17:02: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1856.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:17:05: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-2224.47 149.97 46.79
+L 12/02/2026 - 14:17:21: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1852.71 689.57 28.82 velocity=-103.80 -588.72 124.64
+L 12/02/2026 - 14:17:22: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1902.21 353.67 54.14
+L 12/02/2026 - 14:17:24: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1854.05 689.87 28.82 velocity=-154.72 -577.44 124.64
+L 12/02/2026 - 14:17:26: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1974.05 231.93 90.06
+L 12/02/2026 - 14:17:28: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1855.35 690.28 28.82 velocity=-204.46 -561.75 124.64
+L 12/02/2026 - 14:17:30: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-2050.84 305.36 114.35
+L 12/02/2026 - 14:17:32: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1852.69 689.74 29.55 velocity=-105.37 -597.63 156.31
+L 12/02/2026 - 14:17:34: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1919.76 190.34 62.91
+L 12/02/2026 - 14:17:35: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1854.01 690.03 29.55 velocity=-157.06 -586.17 156.31
+L 12/02/2026 - 14:17:38: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-1977.22 175.80 91.64
+L 12/02/2026 - 14:17:40: [mirage_probe.smx] PROBE LAUNCH userid=8 xyz=-1855.29 690.44 29.55 velocity=-207.55 -570.25 156.31
+L 12/02/2026 - 14:17:42: [mirage_probe.smx] PROBE SMOKE userid=8 xyz=-2039.60 225.58 122.83
+L 12/02/2026 - 14:17:54: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:17:57: [mirage_tactics.smx] ROUND_START game_time=300.37
+L 12/02/2026 - 14:18:00: [mirage_tactics.smx] plan=3 bots=3
+L 12/02/2026 - 14:18:49: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:19:35: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 14:20:05: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:20:07: [mirage_tactics.smx] ROUND_START game_time=426.11
+L 12/02/2026 - 14:20:11: [mirage_tactics.smx] plan=3 bots=3
+L 12/02/2026 - 14:20:57: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:21:30: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:21:34: [mirage_tactics.smx] ROUND_START game_time=509.94
+L 12/02/2026 - 14:21:36: [mirage_tactics.smx] plan=3 bots=3
+L 12/02/2026 - 14:22:02: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:22:04: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:22:57: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:22:58: [mirage_tactics.smx] ROUND_START game_time=593.95
+L 12/02/2026 - 14:23:03: [mirage_tactics.smx] plan=3 bots=3
+L 12/02/2026 - 14:23:31: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:23:33: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:24:24: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:24:26: [mirage_tactics.smx] ROUND_START game_time=682.39
+L 12/02/2026 - 14:24:30: [mirage_tactics.smx] plan=3 bots=3
+L 12/02/2026 - 14:24:53: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:24:55: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:25:07: [mirage_tactics.smx] arrival Reed
+L 12/02/2026 - 14:25:42: [mirage_tactics.smx] ROUND_START game_time=757.76
+L 12/02/2026 - 14:25:48: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 14:26:23: [mirage_tactics.smx] arrival Norm
+L 12/02/2026 - 14:26:36: [mirage_tactics.smx] arrival Dan
+L 12/02/2026 - 14:26:45: [mirage_tactics.smx] arrival Reed
+L 12/02/2026 - 14:47:32: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:47:32: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 14:47:36: [mirage_tactics.smx] END event=round_end game_time=1.43
+L 12/02/2026 - 14:47:40: [mirage_tactics.smx] ROUND_START game_time=4.44
+L 12/02/2026 - 14:49:16: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1686.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:49:21: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-1978.35 -214.94 -165.96
+L 12/02/2026 - 14:49:32: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1686.49 691.07 30.02 velocity=-258.62 -554.62 178.04
+L 12/02/2026 - 14:49:36: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-1978.35 -214.94 -165.96
+L 12/02/2026 - 14:49:52: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1856.65 690.71 28.33 velocity=-249.71 -535.52 104.18
+L 12/02/2026 - 14:49:54: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2098.17 335.82 99.12
+L 12/02/2026 - 14:49:56: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.87 691.35 28.33 velocity=-295.44 -511.72 104.18
+L 12/02/2026 - 14:49:59: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2158.89 342.67 79.58
+L 12/02/2026 - 14:50:00: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1856.74 690.54 26.79 velocity=-238.76 -512.03 43.91
+L 12/02/2026 - 14:50:04: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2097.92 399.47 -165.96
+L 12/02/2026 - 14:50:05: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.97 691.18 26.79 velocity=-282.48 -489.27 43.91
+L 12/02/2026 - 14:50:09: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2141.96 394.92 -165.96
+L 12/02/2026 - 14:50:10: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.64 691.75 30.26 velocity=-307.10 -531.92 189.08
+L 12/02/2026 - 14:50:15: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2429.85 107.15 -165.20
+L 12/02/2026 - 14:50:17: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1858.77 692.47 30.26 velocity=-352.30 -503.13 189.08
+L 12/02/2026 - 14:50:21: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2449.06 125.64 -165.45
+L 12/02/2026 - 14:50:36: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.64 691.75 30.26 velocity=-307.10 -531.92 189.08
+L 12/02/2026 - 14:50:41: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2429.85 107.15 -165.20
+L 12/02/2026 - 14:52:04: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.56 691.88 30.73 velocity=-309.07 -535.33 211.50
+L 12/02/2026 - 14:52:09: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2352.92 -22.87 -165.96
+L 12/02/2026 - 14:52:11: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:52:15: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2360.12 -39.42 -165.96
+L 12/02/2026 - 14:52:17: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.34 692.27 31.89 velocity=-312.19 -540.73 269.33
+L 12/02/2026 - 14:52:21: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2521.04 -289.38 -165.96
+L 12/02/2026 - 14:52:23: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1858.68 692.59 30.73 velocity=-354.55 -506.35 211.50
+L 12/02/2026 - 14:52:27: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2458.80 134.29 -165.58
+L 12/02/2026 - 14:52:29: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1858.58 692.73 31.20 velocity=-356.34 -508.91 234.34
+L 12/02/2026 - 14:52:34: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2333.15 -44.57 -165.96
+L 12/02/2026 - 14:52:36: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1858.42 692.96 31.89 velocity=-358.13 -511.46 269.33
+L 12/02/2026 - 14:52:39: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2387.80 -313.36 124.76
+L 12/02/2026 - 14:53:06: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.34 692.27 31.89 velocity=-312.19 -540.73 269.33
+L 12/02/2026 - 14:53:11: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2521.04 -289.38 -165.96
+L 12/02/2026 - 14:53:43: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:53:48: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2360.12 -39.42 -165.96
+L 12/02/2026 - 14:54:14: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:54:18: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2360.12 -39.42 -165.96
+L 12/02/2026 - 14:54:20: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:54:24: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2361.74 -37.32 -161.93
+L 12/02/2026 - 14:54:26: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:54:30: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2361.74 -37.32 -161.93
+L 12/02/2026 - 14:54:32: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:54:36: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2361.74 -37.32 -161.93
+L 12/02/2026 - 14:54:47: [mirage_probe.smx] PROBE LAUNCH userid=3 xyz=-1857.48 692.03 31.20 velocity=-310.63 -538.03 234.34
+L 12/02/2026 - 14:54:51: [mirage_probe.smx] PROBE SMOKE userid=3 xyz=-2360.12 -39.42 -165.96
+L 12/02/2026 - 14:56:03: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:56:04: [mirage_tactics.smx] ROUND_START game_time=508.52
+L 12/02/2026 - 14:56:09: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 14:56:46: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 14:57:16: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 14:57:24: [mirage_tactics.smx] SMOKE FAIL no confirmed detonation
+L 12/02/2026 - 14:57:45: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 14:57:56: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:57:58: [mirage_tactics.smx] ROUND_START game_time=616.06
+L 12/02/2026 - 14:58:02: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 14:58:37: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 14:58:38: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 14:58:43: [mirage_tactics.smx] SMOKE landed -2360 -33 -165
+L 12/02/2026 - 14:58:44: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 14:59:00: [mirage_tactics.smx] fallback Dennis stage=3 area=73 next=52 xyz=-1725.6 733.4 -39.9
+L 12/02/2026 - 14:59:08: [mirage_tactics.smx] fallback Perry stage=3 area=73 next=52 xyz=-1703.7 701.4 -39.9
+L 12/02/2026 - 14:59:16: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 14:59:40: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 14:59:42: [mirage_tactics.smx] ROUND_START game_time=710.53
+L 12/02/2026 - 14:59:46: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:00:30: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:00:31: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:00:36: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:00:38: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:00:53: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:01:01: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 15:01:09: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:05:59: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1126.98 -78.63 -68.97 velocity=-446.62 -18.19 816.15
+L 12/02/2026 - 15:06:04: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=850.91 -107.99 -148.46
+L 12/02/2026 - 15:06:06: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1127.98 -78.36 -68.29 velocity=-399.68 -5.61 848.11
+L 12/02/2026 - 15:06:11: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=473.63 -87.55 122.03
+L 12/02/2026 - 15:06:13: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1129.03 -78.08 -67.69 velocity=-350.49 7.56 876.21
+L 12/02/2026 - 15:06:17: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=571.56 -66.05 122.03
+L 12/02/2026 - 15:06:19: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1125.29 -80.87 -68.29 velocity=-392.64 -74.93 848.11
+L 12/02/2026 - 15:06:24: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=211.04 -200.21 -165.62
+L 12/02/2026 - 15:06:26: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1130.83 -73.66 -68.29 velocity=-395.38 72.95 848.11
+L 12/02/2026 - 15:06:31: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=483.52 45.77 122.03
+L 12/02/2026 - 15:06:47: [mirage_probe.smx] PROBE LAUNCH userid=7 xyz=1125.29 -80.87 -68.29 velocity=-392.64 -74.93 848.11
+L 12/02/2026 - 15:06:53: [mirage_probe.smx] PROBE SMOKE userid=7 xyz=211.04 -200.21 -165.62
+L 12/02/2026 - 15:07:26: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:07:28: [mirage_tactics.smx] ROUND_START game_time=1166.11
+L 12/02/2026 - 15:07:31: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:08:18: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:08:19: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:08:24: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:08:25: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:08:40: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:08:58: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 15:09:02: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 15:15:16: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:15:17: [mirage_tactics.smx] ROUND_START game_time=1634.13
+L 12/02/2026 - 15:15:21: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:16:04: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:16:06: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:16:10: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:16:12: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:16:27: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:16:35: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:17:07: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:17:10: [mirage_tactics.smx] ROUND_START game_time=1747.36
+L 12/02/2026 - 15:17:13: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:18:00: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:18:01: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:18:06: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:18:07: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:18:26: [mirage_tactics.smx] fallback Dennis stage=3 area=73 next=52 xyz=-1751.0 730.6 -39.9
+L 12/02/2026 - 15:18:43: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:18:55: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 15:19:15: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:19:17: [mirage_tactics.smx] ROUND_START game_time=1874.32
+L 12/02/2026 - 15:19:21: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:20:07: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:20:08: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:20:13: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:20:15: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:20:36: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 15:20:39: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:20:48: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 15:21:01: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:22:46: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:22:47: [mirage_tactics.smx] ROUND_START game_time=2084.36
+L 12/02/2026 - 15:22:52: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:23:37: [mirage_tactics.smx] SMOKE start owner=Dennis
+L 12/02/2026 - 15:23:38: [mirage_tactics.smx] SMOKE released owner=Dennis
+L 12/02/2026 - 15:23:43: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 15:23:44: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 15:23:58: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 15:24:25: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:24:25: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:24:25: [mirage_tactics.smx] WINDOW TEST owner=Dennis
+L 12/02/2026 - 15:24:45: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 15:24:48: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:25:21: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:25:21: [mirage_tactics.smx] WINDOW TEST owner=Dennis
+L 12/02/2026 - 15:25:41: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 15:25:44: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:25:55: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:26:51: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 15:27:26: [mirage_tactics.smx] PLAN_STOP expiry=1 host=1
+L 12/02/2026 - 15:31:49: [mirage_tactics.smx] END event=round_end game_time=2625.37
+L 12/02/2026 - 15:31:56: [mirage_tactics.smx] ROUND_START game_time=2632.63
+L 12/02/2026 - 15:34:13: [mirage_tactics.smx] END event=bomb_planted game_time=2769.71
+L 12/02/2026 - 15:34:40: [mirage_tactics.smx] END event=round_end game_time=2796.46
+L 12/02/2026 - 15:34:46: [mirage_tactics.smx] ROUND_START game_time=2802.00
+L 12/02/2026 - 15:38:13: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:38:13: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:38:13: [mirage_tactics.smx] WINDOW TEST owner=Dennis
+L 12/02/2026 - 15:38:26: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 15:38:28: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:38:50: [mirage_tactics.smx] arrival Perry
+L 12/02/2026 - 15:38:56: [mirage_tactics.smx] arrival Orin
+L 12/02/2026 - 15:39:01: [mirage_tactics.smx] END event=bomb_planted game_time=3057.44
+L 12/02/2026 - 15:39:13: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 15:39:13: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 15:39:13: [mirage_tactics.smx] WINDOW TEST owner=Dennis
+L 12/02/2026 - 15:39:18: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 15:39:21: [mirage_tactics.smx] arrival Dennis
+L 12/02/2026 - 15:39:44: [mirage_tactics.smx] END event=round_end game_time=3100.03
+L 12/02/2026 - 15:39:49: [mirage_tactics.smx] ROUND_START game_time=3105.04
+L 12/02/2026 - 15:40:08: [mirage_tactics.smx] ROUND_START game_time=3124.54
+L 12/02/2026 - 15:40:14: [mirage_tactics.smx] plan=2 bots=3
+L 12/02/2026 - 19:07:45: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:07:45: [mirage_tactics.smx] ROUND_START game_time=1.00
+L 12/02/2026 - 19:07:47: [mirage_tactics.smx] END event=round_end game_time=1.43
+L 12/02/2026 - 19:07:50: [mirage_tactics.smx] ROUND_START game_time=4.44
+L 12/02/2026 - 19:08:20: [mirage_tactics.smx] ROUND_START game_time=34.16
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] ASSIGN Matt group=0 start=1359 -311 -164
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] ASSIGN Paul group=1 start=1359 -215 -164
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] ASSIGN Pat group=0 start=1359 -119 -164
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] ASSIGN Doug group=1 start=1248 -88 -167
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] ASSIGN Rick group=0 start=1139 -277 -167
+L 12/02/2026 - 19:08:31: [mirage_tactics.smx] plan=2 bots=5
+L 12/02/2026 - 19:08:59: [mirage_tactics.smx] fallback Pat stage=1 area=257 next=358 xyz=796.0 631.7 -199.6
+L 12/02/2026 - 19:09:04: [mirage_tactics.smx] ROUND_START game_time=61.30
+L 12/02/2026 - 19:09:11: [mirage_tactics.smx] ASSIGN Paul group=0 start=1235 -336 -167
+L 12/02/2026 - 19:09:11: [mirage_tactics.smx] ASSIGN Pat group=1 start=1183 -13 -167
+L 12/02/2026 - 19:09:11: [mirage_tactics.smx] ASSIGN Doug group=0 start=1295 -13 -167
+L 12/02/2026 - 19:09:11: [mirage_tactics.smx] ASSIGN Rick group=1 start=1248 -208 -167
+L 12/02/2026 - 19:09:11: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:10:00: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:10:01: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:10:06: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 19:10:07: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:10:12: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:10:15: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:10:22: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:10:38: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:10:39: [mirage_tactics.smx] ROUND_START game_time=135.67
+L 12/02/2026 - 19:10:48: [mirage_tactics.smx] ASSIGN Paul group=0 start=1359 -119 -164
+L 12/02/2026 - 19:10:48: [mirage_tactics.smx] ASSIGN Pat group=1 start=1248 -88 -167
+L 12/02/2026 - 19:10:48: [mirage_tactics.smx] ASSIGN Doug group=0 start=1139 -277 -167
+L 12/02/2026 - 19:10:48: [mirage_tactics.smx] ASSIGN Rick group=1 start=1139 -173 -167
+L 12/02/2026 - 19:10:48: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:11:34: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:11:36: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:11:40: [mirage_tactics.smx] SMOKE landed -2360 -33 -165
+L 12/02/2026 - 19:11:42: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:11:56: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:12:02: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:12:09: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:12:50: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:12:52: [mirage_tactics.smx] ROUND_START game_time=230.14
+L 12/02/2026 - 19:13:00: [mirage_tactics.smx] ASSIGN Paul group=0 start=1183 -13 -167
+L 12/02/2026 - 19:13:00: [mirage_tactics.smx] ASSIGN Pat group=1 start=1295 -13 -167
+L 12/02/2026 - 19:13:00: [mirage_tactics.smx] ASSIGN Doug group=0 start=1248 -208 -167
+L 12/02/2026 - 19:13:00: [mirage_tactics.smx] ASSIGN Rick group=1 start=1359 -311 -164
+L 12/02/2026 - 19:13:00: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:13:46: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:13:48: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:13:52: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 19:13:54: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:14:22: [mirage_tactics.smx] fallback Pat stage=3 area=73 next=52 xyz=-1702.1 672.0 -39.9
+L 12/02/2026 - 19:14:23: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:14:24: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:14:25: [mirage_tactics.smx] ROUND_START game_time=286.42
+L 12/02/2026 - 19:14:30: [mirage_tactics.smx] ASSIGN Paul group=0 start=1248 -88 -167
+L 12/02/2026 - 19:14:30: [mirage_tactics.smx] ASSIGN Pat group=1 start=1139 -277 -167
+L 12/02/2026 - 19:14:30: [mirage_tactics.smx] ASSIGN Doug group=0 start=1139 -173 -167
+L 12/02/2026 - 19:14:30: [mirage_tactics.smx] ASSIGN Rick group=1 start=1141 -95 -167
+L 12/02/2026 - 19:14:30: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:14:58: [mirage_tactics.smx] fallback Doug stage=1 area=257 next=358 xyz=796.0 631.7 -199.6
+L 12/02/2026 - 19:15:10: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:15:11: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:15:16: [mirage_tactics.smx] SMOKE landed -2360 -33 -165
+L 12/02/2026 - 19:15:17: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:15:23: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:15:27: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:15:31: [mirage_tactics.smx] fallback Rick stage=3 area=55 next=348 xyz=-1419.0 756.3 -79.9
+L 12/02/2026 - 19:15:35: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1971 232 -167
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1700 593 -165
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] ASSIGN Doug group=0 start=796 631 -199
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1419 756 -79
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:16:14: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:16:16: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:16:20: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:16:22: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:16:29: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:16:36: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:16:41: [mirage_tactics.smx] fallback Rick stage=3 area=73 next=52 xyz=-1694.2 735.5 -39.9
+L 12/02/2026 - 19:16:45: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1972 232 -167
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1703 703 -39
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1642 710 -39
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1694 735 -39
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:17:29: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:17:35: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:17:37: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:17:41: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:17:43: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:17:46: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:17:57: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1699 569 -166
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1699 608 -164
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1573 581 -167
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1699 576 -104
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:18:21: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:18:27: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:18:28: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:18:33: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:18:34: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:18:38: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:18:38: [mirage_tactics.smx] ENTRY Paul smoke_remaining=9.37
+L 12/02/2026 - 19:18:42: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:18:49: [mirage_tactics.smx] ENTRY Rick smoke_remaining=0.11
+L 12/02/2026 - 19:18:49: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:18:51: [mirage_tactics.smx] arrival Rick
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1972 232 -167
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1784 789 -39
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1771 734 -39
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1970 264 -167
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:19:21: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:19:27: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:19:29: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:19:33: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:19:35: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:19:44: [mirage_tactics.smx] fallback Paul stage=3 area=73 next=52 xyz=-1698.5 672.0 -39.9
+L 12/02/2026 - 19:19:48: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1698 672 -39
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1784 789 -39
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1851 792 -39
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1883 789 -39
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:20:25: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:20:31: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:20:33: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:20:37: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:20:39: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:20:42: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:20:43: [mirage_tactics.smx] ENTRY Paul smoke_remaining=9.40
+L 12/02/2026 - 19:20:45: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:20:47: [mirage_tactics.smx] ENTRY Pat smoke_remaining=5.62
+L 12/02/2026 - 19:20:49: [mirage_tactics.smx] arrival Pat
+L 12/02/2026 - 19:20:51: [mirage_tactics.smx] ENTRY Doug smoke_remaining=1.54
+L 12/02/2026 - 19:20:53: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:20:53: [mirage_tactics.smx] arrival Doug
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1972 232 -167
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1971 264 -167
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1939 232 -167
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1707 806 -39
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:21:29: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:21:35: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:21:37: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:21:41: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:21:43: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:21:46: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:21:47: [mirage_tactics.smx] ENTRY Paul smoke_remaining=9.63
+L 12/02/2026 - 19:21:49: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:21:50: [mirage_tactics.smx] ENTRY Pat smoke_remaining=6.13
+L 12/02/2026 - 19:21:53: [mirage_tactics.smx] arrival Pat
+L 12/02/2026 - 19:21:54: [mirage_tactics.smx] ENTRY Doug smoke_remaining=2.35
+L 12/02/2026 - 19:21:56: [mirage_tactics.smx] arrival Doug
+L 12/02/2026 - 19:21:57: [mirage_tactics.smx] SMOKE FAIL expired before execute completed
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] Mirage NAV loaded 625 areas
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] ASSIGN Paul group=0 start=-1970 232 -167
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] ASSIGN Pat group=1 start=-1969 264 -167
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] ASSIGN Doug group=0 start=-1937 232 -167
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] ASSIGN Rick group=1 start=-1709 660 -5
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:22:28: [mirage_tactics.smx] STAGED TEST: subjects teleported; not end-to-end evidence
+L 12/02/2026 - 19:22:34: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:22:36: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:22:40: [mirage_tactics.smx] SMOKE landed -2359 -39 -165
+L 12/02/2026 - 19:22:42: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:22:45: [mirage_tactics.smx] ENTRY Paul smoke_remaining=10.21
+L 12/02/2026 - 19:22:45: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:22:48: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:22:48: [mirage_tactics.smx] ENTRY Pat smoke_remaining=7.29
+L 12/02/2026 - 19:22:51: [mirage_tactics.smx] arrival Pat
+L 12/02/2026 - 19:22:52: [mirage_tactics.smx] ENTRY Doug smoke_remaining=4.08
+L 12/02/2026 - 19:22:55: [mirage_tactics.smx] arrival Doug
+L 12/02/2026 - 19:22:55: [mirage_tactics.smx] ENTRY Rick smoke_remaining=0.76
+L 12/02/2026 - 19:23:00: [mirage_tactics.smx] arrival Rick
+L 12/02/2026 - 19:23:18: [mirage_tactics.smx] ROUND_START game_time=770.83
+L 12/02/2026 - 19:23:45: [mirage_tactics.smx] ASSIGN Paul group=0 start=1295 -13 -167
+L 12/02/2026 - 19:23:45: [mirage_tactics.smx] ASSIGN Pat group=1 start=1248 -208 -167
+L 12/02/2026 - 19:23:45: [mirage_tactics.smx] ASSIGN Doug group=0 start=1359 -311 -164
+L 12/02/2026 - 19:23:45: [mirage_tactics.smx] ASSIGN Rick group=1 start=1359 -215 -164
+L 12/02/2026 - 19:23:45: [mirage_tactics.smx] plan=2 bots=4
+L 12/02/2026 - 19:24:38: [mirage_tactics.smx] SMOKE start owner=Paul
+L 12/02/2026 - 19:24:40: [mirage_tactics.smx] SMOKE released owner=Paul
+L 12/02/2026 - 19:24:44: [mirage_tactics.smx] SMOKE landed -2360 -34 -165
+L 12/02/2026 - 19:24:45: [mirage_tactics.smx] SMOKE bloomed, attack released
+L 12/02/2026 - 19:24:49: [mirage_tactics.smx] ENTRY Paul smoke_remaining=10.23
+L 12/02/2026 - 19:24:49: [mirage_tactics.smx] SMOKE owner cleared window
+L 12/02/2026 - 19:24:51: [mirage_tactics.smx] arrival Paul
+L 12/02/2026 - 19:24:52: [mirage_tactics.smx] ENTRY Pat smoke_remaining=7.30
+L 12/02/2026 - 19:24:55: [mirage_tactics.smx] arrival Pat
+L 12/02/2026 - 19:24:55: [mirage_tactics.smx] ENTRY Doug smoke_remaining=4.11
+L 12/02/2026 - 19:24:58: [mirage_tactics.smx] arrival Doug
+L 12/02/2026 - 19:24:59: [mirage_tactics.smx] ENTRY Rick smoke_remaining=0.79
+L 12/02/2026 - 19:25:03: [mirage_tactics.smx] arrival Rick
+L 12/02/2026 - 19:25:59: [mirage_tactics.smx] SMOKE FAIL owner disconnected

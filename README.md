@@ -11,10 +11,10 @@ Counter-Strike: Source / SourceMod 的 `de_mirage_rc1` T方战术原型。不是
 
 ## 构建
 
-需要用户自行准备地图 `de_mirage_rc1` 的匹配 BSP/NAV、Python 3、SourceMod 1.12 + SDKTools/CS:Source扩展和gamedata，不分发地图、视频、游戏资产或运行库。
+所用 BSP/NAV 已放在 `maps/`（见哈希清单），复制到游戏 `cstrike/maps/`。另需 Python 3、SourceMod 1.12 + SDKTools/CS:Source扩展和gamedata，不分发参考视频或第三方运行库。地图保留原作者归属，本项目不为第三方地图另授许可证。
 
 ```powershell
-python tools/mirage_nav.py '你的地图路径/de_mirage_rc1.nav'
+python tools/mirage_nav.py maps/de_mirage_rc1.nav
 & '路径/spcomp64.exe' src/mirage_tactics.sp '-obuild/mirage-tactics/mirage_tactics.smx'
 ```
 
@@ -35,6 +35,6 @@ python tools/mirage_nav.py '你的地图路径/de_mirage_rc1.nav'
 3. A二楼及B通道速度/卡点、战斗中控制权交接、经济/购买、携包下包流程及Steam正常入口完整验收。
 4. 源码包含GivePlayerItem等实验逻辑与测试命令，需要在正式模式处理经济并剥离测试入口。
 
-原状态文件中的早期“最新全流程未完成”描述已被上述19:23测试更新，但整个项目仍未通过验收。本仓库不包含未脱敏的原始游戏日志或本机配置。
+原状态文件中的早期“最新全流程未完成”描述已被上述19:23测试更新，但整个项目仍未通过验收。本仓库不包含未脱敏的原始游戏日志或本机配置；脱敏测试日志和验证范围见 [evidence/README.md](evidence/README.md)。
 
 参考：用户指定的道具教学 https://www.bilibili.com/video/BV1ip4y1d76S/ ，视频未随源码分发。
