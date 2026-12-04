@@ -38,3 +38,9 @@ python tools/mirage_nav.py maps/de_mirage_rc1.nav
 原状态文件中的早期“最新全流程未完成”描述已被上述19:23测试更新，但整个项目仍未通过验收。本仓库不包含未脱敏的原始游戏日志或本机配置；脱敏测试日志和验证范围见 [evidence/README.md](evidence/README.md)。
 
 参考：用户指定的道具教学 https://www.bilibili.com/video/BV1ip4y1d76S/ ，视频未随源码分发。
+
+### 0.1.7-dev
+
+中路夹 B 已接入中路过点烟、VIP 窗口烟和超市门烟。B 小组等待超市烟起效，再与二楼组一起进点。A 点链接烟和警家烟仍待实现。
+
+导航查询现在由转向和路线更新共用。在同一 VIP 视角测试中，旧查询的三次 HUD 读数为 6、6、6 FPS，新查询为 59、57、59 FPS。这是开局短时采样。见 [游戏截图](evidence/perf-hud-samples.jpg)。

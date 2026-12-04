@@ -1,0 +1,14 @@
+{
+  "label": "perf-route",
+  "time": "2026-12-05T01:18:29.583612",
+  "command": "mirage_test_plan 3",
+  "entries": [
+    12.34,
+    11.36
+  ],
+  "arrivals": 4,
+  "staged": false,
+  "coverage_verified": false,
+  "status": "Mirage ready=1 areas=625 plan=3\n",
+  "failures": []
+}
