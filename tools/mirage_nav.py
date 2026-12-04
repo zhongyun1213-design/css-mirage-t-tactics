@@ -1,9 +1,10 @@
 from pathlib import Path
-import sys,math,heapq,json
+import sys,math,heapq,json,argparse
 sys.path.insert(0,str(Path(__file__).parent))
-from dust2_nav import read_nav,center
-root=Path(__file__).resolve().parents[1]; out=root/'build/mirage-tactics';out.mkdir(exist_ok=True)
-a=read_nav(Path('D:/steam/steamapps/common/Counter-Strike Source/cstrike/maps/de_mirage_rc1.nav'))
+from nav_reader import read_nav,center
+root=Path(__file__).resolve().parents[1]; out=root/'build/mirage-tactics';out.mkdir(parents=True,exist_ok=True)
+parser=argparse.ArgumentParser();parser.add_argument('nav',type=Path);args=parser.parse_args()
+a=read_nav(args.nav)
 anchors=[('ramp',(450,-1700,-168)),('palace',(800,-2100,-40)),('A',(-432,-2204,-168)),('apps',(-1200,600,-40)),('B',(-2056,256,-168)),('topmid',(250,-300,-168)),('mid',(-600,-600,-264)),('short',(-1300,-100,-168)),('apps_approach',(950,500,-262)),('apps_stairs_exit',(600,700,-136))]
 ids=list(a);index={k:i for i,k in enumerate(ids)}
 goals=[min(ids,key=lambda k:math.dist(center(a[k]),p)) for _,p in anchors]
