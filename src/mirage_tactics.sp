@@ -2,7 +2,7 @@
 #pragma newdecls required
 #include <sourcemod>
 #include <sdktools>
-public Plugin myinfo={name="Mirage RC1 T Tactics",author="Codex",version="0.1.7-dev"};
+public Plugin myinfo={name="Mirage RC1 T Tactics",author="Codex",version="0.1.8-dev"};
 #define N 1024
 float low[N][3],high[N][3],mid[N][3],corner[N][2];int flags[N],hop[N][10],goals[10],count;
 int routes[3][2][5]={{{0,2,-1,-1,-1},{1,2,-1,-1,-1}},{{8,9,3,4,-1},{8,9,3,4,-1}},{{5,7,4,-1,-1},{8,9,3,4,-1}}};
@@ -179,13 +179,22 @@ bool MidUtility(int c,const float p[3],int &buttons,float vel[3],float angles[3]
  if(smokePhase<0 || (smokePhase<3 && (!smokeOwner || !IsClientInGame(smokeOwner) || !IsPlayerAlive(smokeOwner))) ||
     (smokePhase==0 && now>midApproachDeadline) || (smokePhase==3 && now-midReleaseAt>9.0)){
   PrintToChatAll("[Mirage] 中路烟未到位，本次夹击取消。");
-  LogMessage("MID abort phase=%d",smokePhase);
+  float pos[3];
+  if(smokeOwner && IsClientInGame(smokeOwner))GetClientAbsOrigin(smokeOwner,pos);
+  LogMessage("MID abort phase=%d vip=%d owner=%d position=%.1f %.1f %.1f",smokePhase,vipPhase,smokeOwner,pos[0],pos[1],pos[2]);
   Clear();
   return false;
  }
  if(c==smokeOwner && smokePhase<=3){
   moved[c]=now;
   if(smokePhase==0){
+   if(!vipPhase && ThrowMarkOccupied(midThrowOrigin,c)){
+    if(!SelectCrossMark(c)){
+     buttons&=~(IN_FORWARD|IN_BACK|IN_MOVELEFT|IN_MOVERIGHT|IN_JUMP);
+     vel[0]=vel[1]=vel[2]=0.0;
+     return true;
+    }
+   }
    float delta[3];
    if(vipPhase){
     // Follow the regular NAV route through the corridor until near the mark.
@@ -193,7 +202,7 @@ bool MidUtility(int c,const float p[3],int &buttons,float vel[3],float angles[3]
     MakeVectorFromPoints(p,vipOrigin,delta);
    }else MakeVectorFromPoints(p,midThrowOrigin,delta); delta[2]=0.0;
    float distance=GetVectorLength(delta);
-   if(distance>1.8){
+   if(distance>4.0){
     GetVectorAngles(delta,angles); TeleportEntity(c,NULL_VECTOR,angles,NULL_VECTOR);
     buttons=IN_FORWARD; vel[0]=Clamp(distance*5.0,10.0,220.0);vel[1]=vel[2]=0.0;
     return true;
@@ -211,8 +220,33 @@ bool MidUtility(int c,const float p[3],int &buttons,float vel[3],float angles[3]
  return false;
 }
 
+bool ThrowMarkOccupied(const float mark[3],int owner){
+ float pos[3];
+ for(int i=1;i<=MaxClients;i++){
+  if(i==owner || !IsClientInGame(i) || !IsPlayerAlive(i))continue;
+  GetClientAbsOrigin(i,pos);
+  float dx=pos[0]-mark[0],dy=pos[1]-mark[1];
+  if(dx*dx+dy*dy<40.0*40.0 && FloatAbs(pos[2]-mark[2])<72.0)return true;
+ }
+ return false;
+}
+bool SelectCrossMark(int owner){
+ float marks[2][3]={{1141.0,-95.0,-167.0},{1141.0,-150.0,-167.0}};
+ for(int i=0;i<2;i++){
+  if(ThrowMarkOccupied(marks[i],owner))continue;
+  midThrowOrigin=marks[i];
+  midExpected[0]=i==0?56.0:55.0;
+  midExpected[1]=i==0?-363.0:-402.0;
+  midExpected[2]=-166.0;
+  LogMessage("MID cross mark=%d owner=%N origin=%.0f %.0f",i,owner,marks[i][0],marks[i][1]);
+  return true;
+ }
+ return false;
+}
 void AssignMidThrower(){
  vipPhase=false;midReleased=false;
+ midThrowOrigin[0]=1141.0;midThrowOrigin[1]=-95.0;midThrowOrigin[2]=-167.0;
+ midExpected[0]=56.0;midExpected[1]=-363.0;midExpected[2]=-166.0;
  float best=1.0e10;
  for(int c=1;c<=MaxClients;c++){
   midCrossed[c]=false;
@@ -221,6 +255,7 @@ void AssignMidThrower(){
   float distance=GetVectorDistance(last[c],midThrowOrigin);
   if(distance<best){smokeOwner=c;best=distance;}
  }
+ if(smokeOwner)SelectCrossMark(smokeOwner);
  midApproachDeadline=GetGameTime()+FindConVar("mp_freezetime").FloatValue+12.0;
 }
 

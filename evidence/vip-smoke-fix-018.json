@@ -1,0 +1,22 @@
+{
+  "version": "0.1.8-dev",
+  "tests": [
+    {
+      "log": "blocked-cross-018.log",
+      "bots": 4,
+      "arrivals": 4,
+      "smokes": 3,
+      "combatEnabled": false,
+      "vipConfirmed": true
+    },
+    {
+      "log": "normal-cross-018.log",
+      "bots": 4,
+      "arrivals": 4,
+      "smokes": 3,
+      "combatEnabled": true,
+      "vipConfirmed": true
+    }
+  ],
+  "limits": "Blocked test placed human at primary mark with normal collision. Live test moved human to observer position. BOT routes were not teleported. Alternate smoke landing verified; edge coverage not re-audited. Old user log has phase 0 timeouts without position diagnostics."
+}

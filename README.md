@@ -44,3 +44,9 @@ python tools/mirage_nav.py maps/de_mirage_rc1.nav
 中路夹 B 已接入中路过点烟、VIP 窗口烟和超市门烟。B 小组等待超市烟起效，再与二楼组一起进点。A 点链接烟和警家烟仍待实现。
 
 导航查询现在由转向和路线更新共用。在同一 VIP 视角测试中，旧查询的三次 HUD 读数为 6、6、6 FPS，新查询为 59、57、59 FPS。这是开局短时采样。见 [游戏截图](evidence/perf-hud-samples.jpg)。
+
+### 0.1.8-dev
+
+Fixed the plan 3 utility approach when a player occupies the fixed T-spawn smoke mark. A second physically calibrated mark is selected when the first is occupied, with its own measured detonation target. Throw arrival tolerance is four map units. The previous 1.8-unit tolerance could leave a thrower waiting only 2.6 units from its mark. Deadline logs now include the phase, VIP flag, owner and position.
+
+In a controlled obstruction test, the human was placed at the primary mark with normal collision. Bots started from their spawn positions, used the alternate mark, confirmed all three smoke detonations and reached B. This test simulates occupancy and does not establish the exact obstruction in older user sessions, whose logs only recorded phase 0 timeouts.
