@@ -1,5 +1,7 @@
 # 测试证据
 
+> 下文是 2026-12-02 的历史测试记录。当前版本的功能状态见 [项目介绍](../README.md)，0.1.8 的投掷位修复结果见 [验证记录](vip-smoke-fix-018.json)。
+
 `2026-12-02-mirage-tests.txt` 从本机2026-12-02 SourceMod日志按 `mirage_tactics.smx` / `mirage_probe.smx` 标签提取，保留失败、fallback、超时、STAGED TEST和成功记录。移除了原日志头、本机路径、真人身份及其他插件日志；BOT名称、测试userid与地图坐标仍保留。不是一段未编辑原始日志，也不是视频证明。
 
 - 19:22:28 起标记为 STAGED TEST 的测试传送了BOT到集合点，只证明局部集合/投掷/出窗流程。
